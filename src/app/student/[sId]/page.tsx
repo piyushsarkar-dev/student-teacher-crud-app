@@ -2,6 +2,13 @@ import EditStudentForm from "@/components/customui/EditStudentForm";
 import { Card, CardHeader, CardTitle } from "@/components/shadcnui/card";
 import { Separator } from "@/components/shadcnui/separator";
 import prisma from "@/lib/dbClient/prisma";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Edit Student | Student Teacher CRUD App",
+  description:
+    "A CRUD application built with Next.js, TypeScript, and Tailwind CSS for managing student and teacher data.",
+};
 
 type EditPageProps = {
   params: Promise<{ sId: string }>;

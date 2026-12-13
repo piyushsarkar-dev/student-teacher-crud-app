@@ -1,6 +1,13 @@
 import AddTeacherForm from "@/components/customui/AddTeacherForm";
 import { Card, CardHeader, CardTitle } from "@/components/shadcnui/card";
 import { Separator } from "@/components/shadcnui/separator";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Add Teacher | Student Teacher CRUD App",
+  description:
+    "A CRUD application built with Next.js, TypeScript, and Tailwind CSS for managing student and teacher data.",
+};
 
 const page = () => {
   return (
